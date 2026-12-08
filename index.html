@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ec">
+  <meta name="description" content="Des recettes faciles avec les ingrédients et sauces que vous avez déjà. Estimation nutritionnelle par portion.">
+  <title>Dans le frigo — des idées avec ce qu’on a</title>
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#accueil"><span class="brand-mark">✳</span> dans le frigo</a><span class="top-note">Moins de gaspillage, plus d’idées</span></header>
+  <main id="accueil">
+    <section class="intro"><p class="eyebrow">TON FRIGO A DÉJÀ UNE IDÉE</p><h1>On cuisine quoi<br><span>avec ce qu’on a&nbsp;?</span></h1><p class="intro-copy">Choisis ce que tu as, ajoute une sauce ou deux, et trouve une recette qui colle à ton placard.</p></section>
+    <section class="picker panel" aria-labelledby="picker-title">
+      <div class="section-heading"><div><p class="eyebrow">ÉTAPE 1</p><h2 id="picker-title">Qu’est-ce qu’il y a chez toi&nbsp;?</h2></div><button id="clear-button" class="text-button" type="button">Tout effacer</button></div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="ingredient-search" type="search" placeholder="Chercher un ingrédient ou une sauce…" autocomplete="off"><kbd>/</kbd></label>
+      <div id="category-list" class="category-list" aria-label="Filtrer par catégorie"></div>
+      <div id="ingredient-list" class="ingredients" aria-label="Ingrédients disponibles"></div>
+      <div class="custom-ingredient"><label class="visually-hidden" for="custom-input">Ajouter un ingrédient</label><input id="custom-input" type="text" placeholder="Ajouter ce qu’on a oublié…" maxlength="35"><button id="add-button" type="button" aria-label="Ajouter l’ingrédient">＋</button></div>
+      <p class="hint">Choisis plusieurs ingrédients. Les ingrédients ajoutés à la main ne modifient pas les estimations nutritionnelles.</p>
+    </section>
+    <section class="filters panel" aria-label="Filtres de recettes"><div class="filters-title"><p class="eyebrow">À TON GOÛT</p><span>Filtrer les idées</span></div><div class="filter-controls"><label>Temps <select id="time-filter"><option value="any">Peu importe</option><option value="20">20 min max</option><option value="30">30 min max</option></select></label><label>Type <select id="diet-filter"><option value="all">Tout</option><option value="vegetarian">Végétarien</option><option value="vegan">Végétalien</option></select></label><label>Tri <select id="sort-filter"><option value="match">Ingrédients disponibles</option><option value="time">Plus rapide</option><option value="energy">Moins énergétique</option></select></label></div></section>
+    <section class="results" aria-labelledby="results-title"><div class="section-heading result-heading"><div><p class="eyebrow">ÉTAPE 2</p><h2 id="results-title">À table&nbsp;?</h2></div><span id="result-count" class="result-count" aria-live="polite"></span></div><div id="recipe-list" class="recipe-grid" aria-live="polite"></div></section>
+    <aside class="nutrition-note"><span class="note-icon">i</span><div><strong>À propos des chiffres nutritionnels</strong><p>Ce sont des estimations pour une portion, calculées avec des profils moyens inspirés des ordres de grandeur de la table Ciqual 2025 (Anses). Ils ne sont pas un export exact de la base : les marques, variétés, quantités et cuissons font varier les résultats. Ce n’est pas un avis médical ni un Nutri-Score officiel.</p><a href="https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/RDMHWY" target="_blank" rel="noreferrer">Voir la table Ciqual 2025 ↗</a></div></aside>
+  </main>
+  <footer><span>Fait pour cuisiner ce qu’on a déjà.</span><a href="README.md">À propos · sources</a></footer>
+</body>
+</html>
