@@ -24,3 +24,4 @@ Ce site n’affiche pas le Nutri-Score officiel. Le Nutri-Score est un système 
 ## Licence
 
 Code publié sous licence MIT. Les données nutritionnelles intégrées sont des estimations de démonstration ; consulter les sources citées pour les données officielles.
+Code publié sous licence MIT. Les données nutritionnelles intégrées sont des estimations de démonstration ; consulter les sources citées pour les données officielles.
